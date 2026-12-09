@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# 학습 결과 (로컬에서 생성됨, 저장소에 올리지 않음)
+runs/
+
+# 압축을 푼 데이터셋 폴더 (zip 만 저장소에 둠)
+dataset_v2/
+dataset_for_skin_app/
+
+# 추론 결과 이미지
+result.jpg

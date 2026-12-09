@@ -1,0 +1,16 @@
+# data.yaml(skin_app) 기준 상대경로. 피부암 재분할판 dataset_v2 폴더를 가리킴.
+path: dataset_v2
+
+train: train/images
+val: valid/images
+test: valid/images
+
+nc: 4
+names: ['Actinic keratosis', 'Atopic Dermatitis', 'Benign keratosis', 'Squamous cell carcinoma']
+
+roboflow:
+  workspace: skin-allergy
+  project: skin-allergy-wdez5
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/skin-allergy/skin-allergy-wdez5/dataset/1ss

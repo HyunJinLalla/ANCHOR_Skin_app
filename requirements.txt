@@ -1,0 +1,8 @@
+# 피부 판별 데모 실행에 필요한 패키지
+# 설치: pip install -r requirements.txt
+#
+# ultralytics 가 torch, torchvision, numpy, pillow 등을 함께 설치합니다.
+# 추론(시연)만 할 경우 아래 두 개로 충분합니다.
+
+ultralytics>=8.4.0
+opencv-python>=4.8.0
