@@ -117,3 +117,13 @@ python3 test.py
 
 학습 데이터: Roboflow **skin-allergy** 공개 데이터셋 (라이선스: CC BY 4.0)
 https://universe.roboflow.com/skin-allergy/skin-allergy-wdez5
+
+---
+
+## 발표 자료 (`presentation/`)
+
+| 파일 | 내용 |
+|---|---|
+| `ANCHOR_A팀_피부병변진단AI_발표.pptx` | 우송대 앵커 경진대회 발표 슬라이드 (9장, 5분 발표용) |
+| `발표스크립트_예상질문.hwp` | 슬라이드별 발표 스크립트 + 예상 질문과 답변 (한글) |
+| `발표스크립트_예상질문.hwpx` | 위 문서의 HWPX 버전 (.hwp가 안 열릴 때 사용) |
